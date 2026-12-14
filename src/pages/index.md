@@ -30,7 +30,7 @@ If you're interested in using the Adobe Express APIs in production for new proje
 
 <Announcement slots="button" variant="secondary"/>
 
-- [Contact us here!](https://airtable.com/appiNBn2w6uT0cpkR/pagqvW9TEvL8Tl4GE/form)
+- [Contact us here!](https://www.adobe.com/go/eapi-contact)
 
 <Resources slots="text, links"/>
 
